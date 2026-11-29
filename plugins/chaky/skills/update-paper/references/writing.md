@@ -9,6 +9,8 @@ Write in plain English that reads like a well-written paper at the target venue.
 One story from title to conclusion (the agreed story in `current_status.md`). Each paragraph has one idea, opens with a signal ("However, ..."), and links visibly to the one before. Read the first sentences in a row: they should tell the story. Story, terms, numbers, and claims agree across every section; the introduction's promises are all delivered.
 
 ## 3. Consistent terms
+- **At most 10 core terms.** A paper with 25-30 terms confuses everyone. Keep only the terms the paper truly needs (usually the core method, conditions, and measures); say everything else in plain English. Never coin a new term: "the agent states a limit of the product", not "limit-disclosure behavior". Over 10 → merge or replace terms with plain words until 10 or fewer remain; dropping one the researcher chose: ask.
+- **Every key term is in `terms.md`,** with one meaning and one example. A term in the paper that is not in `terms.md` → say it in plain words, or ask to add it.
 - **No glossary section.** Introduce each term where the reader first needs it, inside a natural sentence; ideally in a short **walk-through of one interaction** at the start of the method, with a concrete example ("A customer asks whether the blender is dishwasher-safe; the agent's *answer* includes a *disclosure*, a sentence that states a limit of the product").
 - **One name per thing:** each condition, variant, measure, and component has one name, identical in every table, caption, figure, section, and appendix, matching `terms.md`. No internal codes. Descriptions use the same words as the names they explain (a variant "No look-ahead" → the main method's description mentions look-ahead).
 
@@ -26,6 +28,6 @@ Every claim backed by a citation, result, or argument. Say which results are sur
 
 ## Before showing any edit
 1. Reread every sentence, table, and caption as a skeptical reviewer (section 4).
-2. Search the whole paper for each name: defined before first use, spelled the same everywhere (section 3).
+2. Count the terms (10 or fewer, all in `terms.md`); search the whole paper for each name: defined before first use, spelled the same everywhere (section 3).
 3. Check coherence with the rest of the paper (section 2).
 4. Run the unslop pass (`unslop.md`, `patterns.md`), keeping every claim, number, and citation.

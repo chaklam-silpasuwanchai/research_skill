@@ -4,6 +4,9 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.48.0
+- **At most 10 core terms** (`update-paper/references/writing.md`): the paper keeps only the terms it truly needs and says everything else in plain English; it never coins a new term. Every key term is in `terms.md` with a meaning and an example; a term that is not there is said in plain words or added after asking. The check before every edit counts the terms, and the `review` outsider lists them and flags more than 10 or any missing from `terms.md`. Scenario 79.
+
 ## 0.47.0
 - **`review` adds an outsider to the panel:** a senior professor at the venue with broad research sense but outside the topic (e.g. an ACL professor who has never worked on sales agents or honesty). They reread the whole paper for plain English, mark every term, abbreviation, or sentence they would stop on (each with a plainer rewrite), and say whether the problem, the one difference, and the main finding are clear after the intro. The rewrites are easy fixes. The panel is now four reviewers; README, `guide-me`, trigger phrases, and scenario 78 updated.
 
