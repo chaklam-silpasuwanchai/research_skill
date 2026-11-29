@@ -1,4 +1,4 @@
-# My personal research skill (v0.46.0)
+# My personal research skill (v0.47.0)
 
 I have recently tried out Claude Code for my research, and developed several key skills after many months of trial and error.   Hopefully this skill can help you as well in your research journey.   For your information, I have published in top venues like CHI and ACL, so you can trust me a little bit :P
 
@@ -49,7 +49,7 @@ This is a cheat sheet.
 | want the AI to get your feedback | `/brain-dump` | Asks you one question at a time and saves your answers |
 | want to organize your idea (has someone done this? is it new?) | `/update-paper` | Updates your paper, and also consults the 10-15 closest papers: what to copy, your one difference, novel and valid? |
 | want to experiment with something | `/plan-method` | Lets AI help plan a fair experiment and the right tools, learned from 5-15 close papers; then pilot and run |
-| want reviewers' opinions | `/review` | Three reviewers and a meta-review, every citation checked, a Claude/ChatGPT/Gemini check, improvements split into easy and difficult |
+| want reviewers' opinions | `/review` | Four reviewers (one from outside your topic, checking plain English) and a meta-review, every citation checked, a Claude/ChatGPT/Gemini check, improvements split into easy and difficult |
 | feel the AI doesn't write like you | `/setup-writing-style` | Learns from your Google Scholar link, past papers, a paragraph, emails, or blogs, and confirms the terms you'll use |
 | want everything checked from the ground up (code, numbers, paper, board) | `/double-check` | Rechecks the code and every number, rewrites the paper where it is off, checks citations, and updates the notes and board; asks before costly reruns or code fixes behind a result |
 | want your repo tidy and up to date | `/update-repo` | Brings the paper and the AI's internal notes up to date, and cleans up clutter (asks before moving or deleting) |

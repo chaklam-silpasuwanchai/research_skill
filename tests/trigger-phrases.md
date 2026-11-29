@@ -15,6 +15,7 @@
 | "progress update for my advisor" | `guide-me` |
 | "retro" | `guide-me` |
 | "status" | `status` |
+| "is my paper clear to someone outside my topic?" | `review` |
 | "double check everything" | `double-check` |
 | "check everything from scratch" | `double-check` |
 | "recheck my code" | `double-check` |
