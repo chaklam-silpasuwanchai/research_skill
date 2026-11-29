@@ -4,6 +4,9 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.47.0
+- **`review` adds an outsider to the panel:** a senior professor at the venue with broad research sense but outside the topic (e.g. an ACL professor who has never worked on sales agents or honesty). They reread the whole paper for plain English, mark every term, abbreviation, or sentence they would stop on (each with a plainer rewrite), and say whether the problem, the one difference, and the main finding are clear after the intro. The rewrites are easy fixes. The panel is now four reviewers; README, `guide-me`, trigger phrases, and scenario 78 updated.
+
 ## 0.46.0
 Five lessons from real runs, each with an example:
 - **A failed test set becomes development data** (`rigor.md`; pointers from the `plan-method` pilot step and `ai-measures.md` rule 7): after fixing what a check failed, test the fix on a fresh, committed set.
