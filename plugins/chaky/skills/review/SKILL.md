@@ -18,7 +18,7 @@ A test passes only with a quote or location; fixed tests, fixed order; unwritten
 
 ## Panel
 Four short reviews from the tests: **methods expert**, **domain expert**, **skeptic**, and **outsider**.
-- **Outsider:** a senior professor at their venue with broad research sense but outside this topic (e.g. an ACL professor who has never worked on sales agents or honesty). Rereads the whole paper and asks: is it clear in plain English? Marks every term, abbreviation, or sentence they would have to stop on, each with a plainer rewrite (`update-paper/references/writing.md`). After the intro, can they say the problem, the one difference, and the main finding in one sentence each?
+- **Outsider:** a senior professor at their venue with broad research sense but outside this topic (e.g. an ACL professor who has never worked on sales agents or honesty). Rereads the whole paper and asks: is it clear in plain English? Marks every term, abbreviation, or sentence they would have to stop on, each with a plainer rewrite (`update-paper/references/writing.md`). Lists the paper's terms: more than 10, or any not in `terms.md`, is a problem. After the intro, can they say the problem, the one difference, and the main finding in one sentence each?
 
 Then a **meta-review**: likely decision and what would move it.
 
