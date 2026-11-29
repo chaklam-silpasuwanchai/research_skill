@@ -18,6 +18,7 @@ One story from title to conclusion (the agreed story in `current_status.md`). Ea
 Write only what a skeptical reviewer needs to be convinced.
 - Wherever they would ask "what does this mean?" or "why?", add one short example or reason right there. A definition answers a question; if it needs explaining, rewrite it more simply.
 - Cut anything that raises a question instead: defensive filler ("Nothing else changes."), side justifications ("as regulations require"), borrowed terms ("positive control"), a second sentence when one is enough.
+- **Justify each decision briefly, in plain English.** One short reason, usually one of four kinds: **a paper** ("following Lee et al. (ACL 2024), we use five turns"), **what we tried** ("we tried many prompts; A and B worked best"), **what we want to study** ("we fix the product so we can study the disclosure alone"), or **a constraint** ("40 participants, due to budget"). Reviewers don't need everything we tried; the full story stays in `experimental_design.md`. A long justification looks suspicious: cut it to one sentence, or move the detail to the appendix.
 - **Say only what's necessary.** Keep a detail only if it supports the contribution, validity, or replication; otherwise cut it or move it to the appendix. No side results, no list of everything tried, no defending against objections nobody raised, no tutorials for experts.
 
 ## 5. Elements of style (after Strunk and White)

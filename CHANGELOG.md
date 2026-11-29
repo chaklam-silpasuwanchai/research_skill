@@ -4,6 +4,9 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.49.0
+- **Justify each decision briefly** (`update-paper/references/writing.md`, *Don't invite questions*): one short, plain reason per decision, usually a paper, what we tried ("we tried many prompts; A and B worked best"), what we want to study, or a constraint. Reviewers don't need everything we tried; the full story stays in `experimental_design.md`. A long justification looks suspicious, so cut it to one sentence or move the detail to the appendix. Scenario 80.
+
 ## 0.48.0
 - **At most 10 core terms** (`update-paper/references/writing.md`): the paper keeps only the terms it truly needs and says everything else in plain English; it never coins a new term. Every key term is in `terms.md` with a meaning and an example; a term that is not there is said in plain words or added after asking. The check before every edit counts the terms, and the `review` outsider lists them and flags more than 10 or any missing from `terms.md`. Scenario 79.
 
