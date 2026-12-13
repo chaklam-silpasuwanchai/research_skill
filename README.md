@@ -1,11 +1,11 @@
-# My personal research skill (v0.50.0)
+# My personal research skill (v0.51.0)
 
 I have recently tried out Claude Code for my research, and developed several key skills after many months of trial and error.   Hopefully this skill can help you as well in your research journey.   For your information, I have published in top venues like CHI and ACL, so you can trust me a little bit :P
 
 ## The skill mindset
 1. **Everything revolves around tickets and priorities.** I found it extremely difficult to keep track of all the things I need to do, especially when AI keeps throwing information at you.   So the first idea revolves around tickets and priorities which can be found in `components/tickets.md`.  It is inspired by agile practices.   You can use `/update-board` to ask AI to check all tasks, reprioritize stuff, so you don't get lost.
 2. **You are the main researcher, not AI.** I found AI loves to confuse me when doing research, so I built my skill around the idea that I am the one who drives. For those who know,  there is a very popular skill out there named `autoresearch` which does not suit me very much.   My favorite skill, for example, is `/think-deeply`, which I use when I think AI is not thinking multi-dimensionally or has not read enough papers.   Another favorite skill is a simple `/clarify` which asks AI to speak in plain English, provide enough context, and always give at least one example.   Another one is `/brain-dump` which allows me to tell AI what I am thinking via interviewing.
-3. **Define terms early.** It can get very confusing after a few days of talking to AI;  one thing I found extremely useful is agreeing with AI on a set of terms that we work with.  This results in better collaboration with AI,  better writing, and just overall better research.  You can take a look at the initial terms I define for myself:  [`lab-terms.md`](plugins/chaky/skills/update-repo/assets/lab-terms.md). Every project gets the core in `terms.md` and the full list in `components/lab-terms.md`.
+3. **Define terms early.** It can get very confusing after a few days of talking to AI;  one thing I found extremely useful is agreeing with AI on a set of terms that we work with.  This results in better collaboration with AI,  better writing, and just overall better research.  You can take a look at the initial terms I define for myself:  [`lab-terms.md`](plugins/chaky/skills/update-all/assets/lab-terms.md). Every project gets the core in `terms.md` and the full list in `components/lab-terms.md`.
 4. **The paper is the source of truth.** Whatever the AI does, it rewrites the paper, so the paper always says what the project is now. The files in `components/` are just internal notes for the AI.
 
 ## How to set up
@@ -40,8 +40,7 @@ This is a cheat sheet.
 
 | When you... | Use | What happens |
 |---|---|---|
-| are lost | `/guide-me` | Where you are, what needs you, and which skill helps now |
-| have been away for a while | `/status` | What happened since you were last here, what's happening now, what needs your attention, and one skill to try |
+| are lost, or back after a break | `/guide-me` | Catches you up: where you are, what needs you, and which skill helps now |
 | want to know what your tasks are | `/update-board` | Updates your to-do list |
 | are confused by what the AI said | `/clarify` | Explain plainly, with enough context and examples |
 | don't know enough to follow what the AI said | `/teach-me <topic>` | Teaches you when `/clarify` does not work, likely due to a knowledge gap |
@@ -51,8 +50,7 @@ This is a cheat sheet.
 | want to experiment with something | `/plan-method` | Lets AI help plan a fair experiment and the right tools, learned from 5-15 close papers; then pilot and run |
 | want reviewers' opinions | `/review` | Four reviewers (one from outside your topic, checking plain English) and a meta-review, every citation checked, a Claude/ChatGPT/Gemini check, improvements split into easy and difficult |
 | feel the AI doesn't write like you | `/setup-writing-style` | Learns from your Google Scholar link, past papers, a paragraph, emails, or blogs, and confirms the terms you'll use |
-| want everything checked from the ground up (code, numbers, paper, board) | `/double-check` | Rechecks the code and every number, rewrites the paper where it is off, checks citations, and updates the notes and board; asks before costly reruns or code fixes behind a result |
-| want your repo tidy and up to date | `/update-repo` | Brings the paper and the AI's internal notes up to date, and cleans up clutter (asks before moving or deleting) |
+| want everything checked and up to date | `/update-all` | Sets up your project; later rechecks the code and every number, rewrites the paper where it is off, checks citations, updates the notes and board, and cleans up clutter (asks before costly reruns, code fixes behind a result, or moving and deleting files) |
 
 ## Claude mod
 

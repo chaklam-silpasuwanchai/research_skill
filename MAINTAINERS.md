@@ -11,21 +11,21 @@
 - Bump in `plugin.json`, `marketplace.json`, `CITATION.cff`, and the README title; add a `CHANGELOG.md` entry; push. `scripts/validate.py` checks they match, and CI fails a pull request without a bump. Students run `/plugin marketplace update research_skill` and `/plugin update chaky@research_skill`.
 
 ## Add or improve skills
-- Students say "always do X" and Chaky saves it in their project's `AGENTS.md`. Ideas for everyone come in through the Skill feedback issue form.
-- New skills: a verb-noun name (two hyphenated words; a single verb like `clarify` is allowed), lean `SKILL.md`, register under *Supporting skills* in `update-repo/assets/AGENTS.template.md`, update the README table and changelog.
-- Plugin skills are overwritten on update. Per-student preferences live in each project's `AGENTS.md`, not in the skills.
+- Students say "always do X" and Chaky saves it in their project's `components/preferences.md`. Ideas for everyone come in through the Skill feedback issue form.
+- New skills: a verb-noun name (two hyphenated words; a single verb like `clarify` is allowed), lean `SKILL.md`, registered everywhere `CLAUDE.md` lists (the validator checks), plus a changelog entry.
+- Plugin skills are overwritten on update. Per-student preferences live in each project's `components/preferences.md`, not in the skills.
 
 ## Customize for your lab (once)
-Edit `plugins/chaky/skills/update-repo/assets/lab-defaults.md` (preferred venues, meeting rhythm, sign-off, data and AI-use policy). `update-repo` copies it into each student's `AGENTS.md`.
+Edit `plugins/chaky/skills/update-all/assets/lab-defaults.md` (preferred venues, meeting rhythm, sign-off, data and AI-use policy). `update-all` copies it into each student's `AGENTS.md`.
 
 ## Checks
-- `python scripts/validate.py` (needs `pip install pyyaml`): headers, names, README and AGENTS lists, versions, stale names. GitHub Actions runs it on every push.
+- `python scripts/validate.py` (needs `pip install pyyaml`): headers, names, every skill registered (README, AGENTS, guide-me list, trigger phrases, issue form), rule-map homes, versions, stale names. GitHub Actions runs it on every push.
 - `python tests/check_project.py <project> --type chi|nlp`: checks a student project folder.
-- `tests/scenarios.md`: 15 scripted dry runs to do by hand before each release. `tests/trigger-phrases.md`: which phrase should reach which skill.
+- `tests/scenarios.md`: scripted practice runs to do by hand before each release. `tests/trigger-phrases.md`: which phrase should reach which skill.
 
 ## Test checklist before each release
 - [ ] `scripts/validate.py` passes
-- [ ] All 15 scenarios in `tests/scenarios.md` pass
+- [ ] The scenarios in `tests/scenarios.md` pass
 - [ ] Install works on macOS and Windows
 - [ ] "guide me" in an empty folder creates the CHI and ACL/NeurIPS layouts correctly
 - [ ] A quick `review` run gives the same results twice on the same draft

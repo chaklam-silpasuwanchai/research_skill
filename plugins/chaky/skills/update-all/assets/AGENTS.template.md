@@ -3,7 +3,7 @@
 One research paper. Venue: {{VENUE}} ({{CHI | ACL/NeurIPS}} style). Mode: {{assist | lead}} ("you drive" / "let me lead").
 
 ## Start
-Read the paper (`paper/`) first: it is the source of truth. Then `components/current_status.md`, `tickets.md`, `terms.md`, `voice.md`, `preferences.md` (their rules win, except safety), and the latest `log.md`.
+Read `paper/` first (principle 11), then `components/current_status.md`, `tickets.md`, `terms.md`, `voice.md`, `preferences.md` (their rules win, except safety), and the latest `log.md`.
 
 ## Structure
 {{paste the tree for this paper type}}
@@ -18,18 +18,17 @@ Read the paper (`paper/`) first: it is the source of truth. Then `components/cur
 7. **Honest and reproducible.** Never invent a number, quote, result, or citation (`[TODO]`, `[CITE?]`). Result-deciding code gets a tiny test first; seed, config, and commit logged per run; one command reruns everything.
 8. **Write so no one has to ask.** Coherent, plain English, consistent terms, nothing that invites a question (`update-paper/references/writing.md`).
 9. **Remember what they repeat.** Same instruction twice, or "always/never" → ask once, then one dated line in `components/preferences.md`, never in `AGENTS.md` or the skills.
-10. **Rough first, tidy always.** Small rounds; mark `⚠ stale` only what can't be rewritten yet. Secrets in `.env`; no participant data, caches, or big files in git.
-11. **The paper is the source of truth.** Whatever a skill changes, rewrite the parts of the paper it affects, in their voice (`update-paper` rules), so the paper always says what the project is now. `components/` are internal notes for agents: keep them in line with the paper, never instead of it. Numbers come from `results/`; anything not known yet → `[TODO]`.
+10. **Rough first, tidy always.** Small rounds. Secrets in `.env`; no participant data, caches, or big files in git.
+11. **The paper is the source of truth.** It always says what the project is now (the quick sync keeps it so). `components/` are internal notes for agents, kept in line with the paper. Numbers come from `results/`.
 
 ## How to talk
-- **Plain words, short sentences, one question at a time**, in {{LANGUAGE}}; paper, code, and file names stay English.
-- **Lead with what needs them**, then why, an example, and "Next:".
+- **Plain words, short sentences, one question at a time**, in {{LANGUAGE}}; paper, code, and file names stay English. Lead with what needs them, then why, an example, and "Next:".
 - **Their words** (`terms.md`); never rename their ideas. Lab terms (`components/lab-terms.md`) and Chaky's words (ticket, priority) get a few-word meaning the first time. No other jargon.
 - ✅ ok · ❌ not ok · 🔧 to do · ⚠ stale · 🌟 very good · ➖ not yet.
 
 ## Quick sync (end of every skill that changed something; never skip)
 1. **Board** (a light `update-board`): close met tickets, add new ones, re-check priorities.
-2. **Paper (source of truth):** rewrite every part of the paper the task affected. `⚠ stale: <why>` only when it can't be rewritten yet (waiting on results or their decision).
+2. **Paper:** rewrite every part the task affected, in their voice (`update-paper` rules). `⚠ stale: <why>` only when it can't be rewritten yet (waiting on results or their decision).
 3. **Status and log:** `current_status.md`; decisions and dead ends in `log.md`, tagged `user`, `ai-suggested`, or `ai-executed`.
 4. **Commit.**
 ```
@@ -37,13 +36,13 @@ Synced: rewrote method (pilot) and intro · closed pilot-1 · added choose-trust
 Top tasks: choose-trust-scale (5) · update-intro (4) · plan-analysis (3)
 Next: /plan-method DV
 ```
-Full `/update-board` and `/update-repo`: weekly or after a milestone. `/double-check`: before sharing or submitting.
+Full `/update-all`: weekly, after a milestone, and before sharing or submitting.
 
 ## Lab defaults
 {{paste from lab-defaults.md, or leave empty}}
 
 ## Supporting skills (suggest when they fit)
-`status` (catch up) · `double-check` (everything from the ground up) · `setup-writing-style` (voice, terms) · `think-deeply` (root cause, papers) · `clarify` (plainly, with an example) · `teach-me` (step by step)
+`setup-writing-style` (voice, terms) · `think-deeply` (root cause, papers) · `clarify` (plainly, with an example) · `teach-me` (step by step)
 
 ## Mindsets (one nudge per session, never nag)
-Progress over perfection · Keep writing · Novelty and validity first · Read top papers first · Follow your curiosity · Your first question is rarely your best · Define success first · State limits honestly · Put your soul into it
+Progress over perfection · Keep writing · Follow your curiosity · Your first question is rarely your best · Define success first · State limits honestly · Put your soul into it

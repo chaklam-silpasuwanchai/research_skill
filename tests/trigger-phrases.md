@@ -2,7 +2,7 @@
 
 `scripts/validate.py` checks every skill named here exists. Read this list when two skills seem to overlap.
 
-**Disambiguation:** a *specific paper in hand* → `update-paper` (triage). *Unknown new papers or scoop fear* → `update-paper` (watch). *Related-work search* → `update-paper` (search). *Check everything from the ground up and fix it* → `double-check`; *judge the paper like reviewers* → `review`. *Catch up after time away, quick read-only summary* → `status`; *recap, missing tasks, priorities* → `update-board`. *Get what's in my head out* → `brain-dump`. *Is it novel or valid* → `update-paper`; *harder 360° look* → `think-deeply`. *Answer hard to read* → `clarify`; *still lost* → `teach-me`. *Text sounds robotic, stats, figures* → `update-paper`.
+**Disambiguation:** a *specific paper in hand* → `update-paper` (triage). *Unknown new papers or scoop fear* → `update-paper` (watch). *Related-work search* → `update-paper` (search). *Check everything from the ground up and fix it* → `update-all`; *judge the paper like reviewers* → `review`. *Catch up after time away* → `guide-me`; *recap, missing tasks, priorities* → `update-board`. *Get what's in my head out* → `brain-dump`. *Is it novel or valid* → `update-paper`; *harder 360° look* → `think-deeply`. *Answer hard to read* → `clarify`; *still lost* → `teach-me`. *Text sounds robotic, stats, figures* → `update-paper`.
 
 | Phrase | Skill |
 |---|---|
@@ -14,20 +14,20 @@
 | "show my progress" | `guide-me` |
 | "progress update for my advisor" | `guide-me` |
 | "retro" | `guide-me` |
-| "status" | `status` |
+| "status" | `guide-me` |
 | "anything on the board outdated?" | `update-board` |
 | "is my paper clear to someone outside my topic?" | `review` |
-| "double check everything" | `double-check` |
-| "check everything from scratch" | `double-check` |
-| "recheck my code" | `double-check` |
-| "catch me up" | `status` |
-| "it's been a while, what's going on?" | `status` |
-| "set up my paper repo" | `update-repo` |
-| "I want to start a new paper" | `update-repo` |
-| "organize my messy project" | `update-repo` |
-| "update my repo" | `update-repo` |
-| "sync everything with my latest results" | `update-repo` |
-| "is my paper up to date?" | `update-repo` |
+| "double check everything" | `update-all` |
+| "check everything from scratch" | `update-all` |
+| "recheck my code" | `update-all` |
+| "catch me up" | `guide-me` |
+| "it's been a while, what's going on?" | `guide-me` |
+| "set up my paper repo" | `update-all` |
+| "I want to start a new paper" | `update-all` |
+| "organize my messy project" | `update-all` |
+| "update my repo" | `update-all` |
+| "sync everything with my latest results" | `update-all` |
+| "is my paper up to date?" | `update-all` |
 | "show the board" | `update-board` |
 | "what should I do first?" | `update-board` |
 | "change my priorities" | `update-board` |
@@ -97,12 +97,12 @@
 | "is this task still needed?" | `update-board` |
 | "what is my paper's story?" | `update-paper` |
 | "update the paper" | `update-paper` |
-| "clean up my repo" | `update-repo` |
+| "clean up my repo" | `update-all` |
 | "this doesn't sound like me" | `setup-writing-style` |
 | "I suspect someone already did this" | `update-paper` |
 | "would ChatGPT accept this paper?" | `review` |
 | "check my paper with Claude, ChatGPT, and Gemini" | `review` |
 | "here is my Google Scholar link" | `setup-writing-style` |
 | "what is the root cause here?" | `think-deeply` |
-| "remove clutter from my project" | `update-repo` |
+| "remove clutter from my project" | `update-all` |
 | "make my intro argue like the top papers" | `update-paper` |
