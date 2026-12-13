@@ -1,4 +1,4 @@
-# Cleanup (used by `update-repo`)
+# Cleanup (used by `update-all`)
 
 Keep the project lean so the student (and Chaky) can find things. Two kinds of clutter:
 

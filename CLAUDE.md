@@ -19,7 +19,7 @@ Each rule lives in exactly one file; everything else points to it. Add a new rul
 
 | Rule | Home |
 |---|---|
-| Principles (they lead, don't just agree, tickets, learn from papers, root cause, novelty and rigor, honest and reproducible, write so no one asks, remember, tidy, the paper is the source of truth) | `update-repo/assets/AGENTS.template.md` (one line each) |
+| Principles (they lead, don't just agree, tickets, learn from papers, root cause, novelty and rigor, honest and reproducible, write so no one asks, remember, tidy, the paper is the source of truth) | `update-all/assets/AGENTS.template.md` (one line each) |
 | Finding and reading papers, recency, top venues, the one difference | `update-paper/references/papers.md` |
 | Writing: plain English, coherence, consistent terms, don't invite questions, elements of style | `update-paper/references/writing.md` |
 | What goes in each section | `update-paper/references/sections.md` |
@@ -31,9 +31,9 @@ Each rule lives in exactly one file; everything else points to it. Add a new rul
 | Checking unexpected results before calling them surprising | `plan-method/references/rigor.md` |
 | Confirming the researcher's hypothesis | `plan-method/SKILL.md` |
 | Validating AI-based measures (simulated users, LLM judges, trackers, checkers) | `plan-method/references/ai-measures.md` |
-| Default scope: no focus → everything, not just recent (`review`, `update-paper`, `update-board`, `update-repo`) | each skill's own `SKILL.md` |
+| Default scope: no focus → everything, not just recent (`review`, `update-paper`, `update-board`, `update-all`) | each skill's own `SKILL.md` |
 | Citation checking | `review/references/citations.md` |
 | Root cause in depth, 360° look | `think-deeply/SKILL.md` |
-| Lab vocabulary | `update-repo/assets/lab-terms.md` |
-| Cleanup | `update-repo/references/cleanup.md` |
+| Lab vocabulary | `update-all/assets/lab-terms.md` |
+| Cleanup | `update-all/references/cleanup.md` |
 

@@ -1,6 +1,6 @@
 ---
 name: guide-me
-description: Start here for a paper project. Says what needs attention, suggests which skill could help next and why, and lets you choose. Also progress, advisor update, and retro. Use for "guide me", "ask Chaky", "what next", "where am I", "what can you do", "show my progress", "retro".
+description: Start here for a paper project, or after time away. Reads the paper first, catches you up, says what needs attention, suggests which skill could help next and why, and lets you choose. Also progress, advisor update, and retro. Use for "guide me", "ask Chaky", "what next", "where am I", "what can you do", "show my progress", "retro", "catch me up", "it's been a while", "status".
 ---
 
 # Guide Me
@@ -14,9 +14,10 @@ Which one, or something else?
 ```
 
 ## 1. Look
-- No project → suggest `update-repo`. No board → `update-board`.
-- Read `current_status.md`, the board, latest `log.md`, `terms.md`.
-- **Behind?** Suggest `update-repo` first if: no `full update` for 7+ days, results newer than the paper, `⚠ stale` rows, or an old `AGENTS.md`.
+- No project → suggest `update-all`. No board → `update-board`.
+- Read the **paper first** (the source of truth), then everything: `current_status.md`, the whole board, all of `log.md`, `terms.md`, `review.md`, `results/`, and `git log`.
+- **Been away** (last log 7+ days ago, or "catch me up")? Lead with five lines at most: last here (date) · since then (commits, results, closed tickets) · now (stage, top ticket) · needs you (at most three, most urgent first) · suggested skill. 14+ days → also suggest `/update-board`.
+- **Behind?** Suggest `update-all` first if: no `full update` for 7+ days, results newer than the paper, `⚠ stale` rows, or an old `AGENTS.md`.
 - First time or "what can you do?" → show `references/skills.md`.
 
 ## 2. Suggest (one skill + up to two others, then wait)
@@ -29,10 +30,8 @@ Which one, or something else?
 | What to change and measure, participants, pilots, runs | `plan-method` |
 | Writing: the story, a section, stats, figures, reviewer replies | `update-paper` |
 | Draft changed; citations; "can I submit?" | `review` |
-| Before sharing or submitting; after a big change; "check everything" | `double-check` |
-| Back after a break; quick catch-up | `status` |
 | Recap, forgotten or messy tasks | `update-board` |
-| Files or paper behind the latest work | `update-repo` |
+| Files or paper behind the latest work; after a big change; before sharing or submitting; "check everything" | `update-all` |
 | Not happy with what was proposed; wants other paths | `think-deeply` |
 | One answer too technical / still lost | `clarify` / `teach-me` |
 | Wants Chaky to always talk simpler, in their language | add it to `preferences.md` ("always...") |

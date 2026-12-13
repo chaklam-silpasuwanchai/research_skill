@@ -10,7 +10,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "plugins" / "chaky" / "skills"
-CORE = {"guide-me", "update-repo", "brain-dump", "update-board", "plan-method",
+CORE = {"guide-me", "update-all", "brain-dump", "update-board", "plan-method",
         "update-paper", "review"}
 OLD_NAMES = ["research-guide", "research-start", "research-ideation", "research-implementation",
              "research-storytelling", "chaky-reviewer", "pre-submission-check", "literature-snowballing",
@@ -18,6 +18,7 @@ OLD_NAMES = ["research-guide", "research-start", "research-ideation", "research-
              "plan-llm-access", "ask-outside-ai", "code-reproducibly"]
 OLD_BARE = ["setup", "ideate", "implement", "storytell"]
 OLD_NAMES += ["read-papers", "speak-plainly", "think-deeply-and-learn-from-other-papers", "write", "find-papers", "validate-idea", "setup-llms", "remember-this", "check-board", "setup-repo", "start-paper", "plan-tickets", "tidy-board", "shape-idea", "run-study", "write-paper", "review-paper", "polish-prose", "analyze-results", "use-llms", "teach-chaky", "grill-me", "write-code"]
+OLD_NAMES += ["update-repo", "double-check", "status"]
 OLD_NAMES += ["ask-chaky", "map-research", "watch-scoops", "triage-paper", "unslop-prose", "pick-models", "ask-chatbots", "analyze-data", "make-figures", "check-submission"]
 errors, warns = [], []
 def err(m): errors.append(m)
@@ -52,10 +53,24 @@ for d in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
 
 # README and AGENTS template list every skill
 readme = (ROOT / "README.md").read_text()
-agents = (SKILLS / "update-repo" / "assets" / "AGENTS.template.md").read_text()
+agents = (SKILLS / "update-all" / "assets" / "AGENTS.template.md").read_text()
 for n in names:
     if f"`{n}`" not in readme and f"`/{n}" not in readme: err(f"README.md does not list `{n}`")
     if n not in CORE and f"`{n}`" not in agents: err(f"AGENTS template Supporting skills does not list `{n}`")
+
+# every skill is registered where CLAUDE.md says
+issue = (ROOT / ".github" / "ISSUE_TEMPLATE" / "skill-feedback.yml").read_text()
+listing = (SKILLS / "guide-me" / "references" / "skills.md").read_text()
+tptext = (ROOT / "tests" / "trigger-phrases.md").read_text()
+for n in names:
+    if not re.search(rf"[\[ ,]{re.escape(n)}[,\]]", issue): err(f"issue form does not list {n}")
+    if f"`{n}`" not in listing: err(f"guide-me/references/skills.md does not list `{n}`")
+    if f"`{n}`" not in tptext: err(f"tests/trigger-phrases.md has no phrase for `{n}`")
+
+# every home in the CLAUDE.md rule map exists
+claude = (ROOT / "CLAUDE.md").read_text()
+for path in re.findall(r"\| `([a-z\-]+/(?:references|assets)/[\w\-.]+\.md|[a-z\-]+/SKILL\.md)`", claude):
+    if not (SKILLS / path).exists(): err(f"CLAUDE.md rule map points to missing {path}")
 
 # versions agree
 pv = json.loads((ROOT / "plugins/chaky/.claude-plugin/plugin.json").read_text())["version"]

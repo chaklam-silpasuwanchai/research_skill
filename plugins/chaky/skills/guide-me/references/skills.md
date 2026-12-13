@@ -4,8 +4,7 @@ Say "guide me" and Chaky suggests a skill; you choose. Or type `/<skill> <focus>
 
 | When you... | Use | What happens |
 |---|---|---|
-| are lost | `guide-me` | Where you are, what needs you, which skill helps now |
-| have been away a while | `status` | What happened since, what's happening now, what needs you, one skill to try |
+| are lost, or back after a break | `guide-me` | Catches you up: where you are, what needs you, which skill helps now |
 | want to know what your tasks are | `update-board` | Recap, then your to-do list fixed and prioritized |
 | are confused by what the AI said | `clarify` | Bottom line, what needs you, one example |
 | don't know enough to follow what the AI said | `teach-me` | Small steps with a check after each |
@@ -16,5 +15,4 @@ Say "guide me" and Chaky suggests a skill; you choose. Or type `/<skill> <focus>
 | want to write | `update-paper` | Your story first (with alternative storylines), then sections |
 | want reviewers' opinions | `review` | Four reviewers (one an outsider checking plain English), a meta-review, citations, easy and difficult fixes |
 | feel the AI doesn't write like you | `setup-writing-style` | Learns from a paragraph, papers, emails, blogs; confirms your terms |
-| want everything checked from the ground up | `double-check` | Code, numbers, plan, paper, citations, notes, and board; fixes what is off |
-| want the repo tidy and up to date | `update-repo` | Brings the paper and the AI's notes up to date, cleans up clutter |
+| want everything checked and up to date | `update-all` | Set up; or code, numbers, plan, paper, notes, board checked from the ground up; clutter cleaned |

@@ -4,6 +4,15 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.51.0
+Fewer, clearer skills (13 → 11):
+- **`update-repo` is renamed `update-all` and absorbs `double-check`:** it sets up or adopts a project, or checks and updates everything from the ground up (code, numbers, plan, paper, notes, cleanup, board), with one report. Full or paid reruns and code fixes behind a result are critical. After updating, run `/plugin update chaky@research_skill`; `/update-repo` and `/double-check` no longer exist.
+- **`status` is removed; `guide-me` catches you up.** It reads the paper first, then everything (board, full log, review notes, results, git history). After 7+ days away (or "catch me up") it leads with a five-line catch-up.
+- **`AGENTS.md` template trimmed (676 → 616 words), no rule removed:** the source-of-truth rewrite is stated once (in the quick sync), stale marking once, two mindsets that repeated principles removed, and two "How to talk" lines merged.
+- `review`'s outsider example no longer names one paper's topic.
+- **Validator:** checks that every skill is in the issue form, `guide-me`'s list, and the trigger phrases, and that every home in the `CLAUDE.md` rule map exists. `update-repo`, `double-check`, and `status` are flagged as old names.
+- `MAINTAINERS.md`: preferences live in `components/preferences.md`; stale counts fixed.
+
 ## 0.50.0
 - **`update-board` finds outdated tickets:** every open ticket is checked against the paper, `log.md`, and the latest results. It is dropped (with a reason) when a later decision replaced it, the plan, story, or measure it serves changed, its blocker was dropped, or it is already done another way. A ticket untouched for 3+ weeks gets a "still needed?" question. **Keep it small:** more than ~15 open tickets → look harder for outdated, duplicate, and nice-to-have ones, and park priority 1-2 under Fog. Scenario 81.
 

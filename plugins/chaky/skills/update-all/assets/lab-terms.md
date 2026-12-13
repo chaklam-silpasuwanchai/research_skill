@@ -1,6 +1,6 @@
 # Lab terms (AIT Brain Lab)
 
-The lab maintainer edits this file once. `update-repo` copies the **Core** part into every project's `components/terms.md` (read every session) and the whole file to `components/lab-terms.md` (looked up only when a term comes up). The first time a term comes up in a session, give its plain meaning in a few words, e.g. "IV (independent variable, a.k.a. factor: what you change)".
+The lab maintainer edits this file once. `update-all` copies the **Core** part into every project's `components/terms.md` (read every session) and the whole file to `components/lab-terms.md` (looked up only when a term comes up). The first time a term comes up in a session, give its plain meaning in a few words, e.g. "IV (independent variable, a.k.a. factor: what you change)".
 
 # Core (copied into terms.md)
 
