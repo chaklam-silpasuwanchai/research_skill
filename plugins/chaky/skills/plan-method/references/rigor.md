@@ -1,4 +1,4 @@
-# Rigor (used by `plan-method`, `update-paper`, `review`)
+# Rigor (used by `plan-method`, `update-paper`, `review-draft`)
 
 Rigor is what makes reviewers believe the result. A single comparison with a single analysis is rarely enough. Compare many things, analyze many ways, and make every comparison fair.
 

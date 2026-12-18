@@ -22,4 +22,4 @@ Ask one at a time, suggesting an answer each time (the lab's one-page outline): 
 - **Stats, tables, figures:** `references/stats.md`, `references/figures.md`. **Reviewer replies:** `references/response.md`.
 
 ## Finish
-**Title check:** does the title still fit the story and the one difference? If a better one exists, suggest 2-3 with a reason each; they choose. Citations fetched, never invented (`[CITE?]`). Quick sync (`AGENTS.md`); suggest `review`.
+**Title check:** does the title still fit the story and the one difference? If a better one exists, suggest 2-3 with a reason each; they choose. Citations fetched, never invented (`[CITE?]`). Quick sync (`AGENTS.md`); suggest `review-draft`.

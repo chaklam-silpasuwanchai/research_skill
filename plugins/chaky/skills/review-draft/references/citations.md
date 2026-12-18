@@ -1,4 +1,4 @@
-# Citation check (used by `review`; every entry, every time)
+# Citation check (used by `review-draft`; every entry, every time)
 
 A wrong or invented reference can sink a paper. Check **every** entry in the `.bib` and **every** `\cite`, not a sample. Never mark an entry ✅ without a source link you actually opened.
 

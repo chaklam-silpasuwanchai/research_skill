@@ -2,7 +2,7 @@
 
 `scripts/validate.py` checks every skill named here exists. Read this list when two skills seem to overlap.
 
-**Disambiguation:** a *specific paper in hand* → `update-paper` (triage). *Unknown new papers or scoop fear* → `update-paper` (watch). *Related-work search* → `update-paper` (search). *Check everything from the ground up and fix it* → `update-all`; *judge the paper like reviewers* → `review`. *Catch up after time away* → `guide-me`; *recap, missing tasks, priorities* → `update-board`. *Get what's in my head out* → `brain-dump`. *Is it novel or valid* → `update-paper`; *harder 360° look* → `think-deeply`. *Answer hard to read* → `clarify`; *still lost* → `teach-me`. *Text sounds robotic, stats, figures* → `update-paper`.
+**Disambiguation:** a *specific paper in hand* → `update-paper` (triage). *Unknown new papers or scoop fear* → `update-paper` (watch). *Related-work search* → `update-paper` (search). *Check everything from the ground up and fix it* → `update-all`; *judge the paper like reviewers* → `review-draft`. *Catch up after time away* → `guide-me`; *recap, missing tasks, priorities* → `update-board`. *Get what's in my head out* → `brain-dump`. *Is it novel or valid* → `update-paper`; *harder 360° look* → `think-deeply`. *Answer hard to read* → `clarify`; *still lost* → `teach-me`. *Text sounds robotic, stats, figures* → `update-paper`.
 
 | Phrase | Skill |
 |---|---|
@@ -16,7 +16,7 @@
 | "retro" | `guide-me` |
 | "status" | `guide-me` |
 | "anything on the board outdated?" | `update-board` |
-| "is my paper clear to someone outside my topic?" | `review` |
+| "is my paper clear to someone outside my topic?" | `review-draft` |
 | "double check everything" | `update-all` |
 | "check everything from scratch" | `update-all` |
 | "recheck my code" | `update-all` |
@@ -54,15 +54,15 @@
 | "write my introduction" | `update-paper` |
 | "draft the whole paper" | `update-paper` |
 | "plan Figure 1" | `update-paper` |
-| "quick review" | `review` |
-| "would this pass at CHI?" | `review` |
-| "check my citations" | `review` |
+| "quick review" | `review-draft` |
+| "would this pass at CHI?" | `review-draft` |
+| "check my citations" | `review-draft` |
 | "write my limitations" | `update-paper` |
 | "reply to the reviewers" | `update-paper` |
-| "how am I doing?" | `review` |
-| "can I submit now?" | `review` |
-| "camera-ready checklist" | `review` |
-| "anonymize my paper" | `review` |
+| "how am I doing?" | `review-draft` |
+| "can I submit now?" | `review-draft` |
+| "camera-ready checklist" | `review-draft` |
+| "anonymize my paper" | `review-draft` |
 | "I found a new paper" | `update-paper` |
 | "someone already did this" | `update-paper` |
 | "any new papers on my topic?" | `update-paper` |
@@ -79,7 +79,7 @@
 | "set up OpenRouter" | `plan-method` |
 | "run a local LLM" | `plan-method` |
 | "help me label data" | `plan-method` |
-| "get a second opinion from Gemini" | `review` |
+| "get a second opinion from Gemini" | `review-draft` |
 | "clarify" | `clarify` |
 | "that was too technical, say it simply" | `clarify` |
 | "think deeply about this" | `think-deeply` |
@@ -100,8 +100,8 @@
 | "clean up my repo" | `update-all` |
 | "this doesn't sound like me" | `setup-writing-style` |
 | "I suspect someone already did this" | `update-paper` |
-| "would ChatGPT accept this paper?" | `review` |
-| "check my paper with Claude, ChatGPT, and Gemini" | `review` |
+| "would ChatGPT accept this paper?" | `review-draft` |
+| "check my paper with Claude, ChatGPT, and Gemini" | `review-draft` |
 | "here is my Google Scholar link" | `setup-writing-style` |
 | "what is the root cause here?" | `think-deeply` |
 | "remove clutter from my project" | `update-all` |

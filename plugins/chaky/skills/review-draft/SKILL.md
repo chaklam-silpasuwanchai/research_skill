@@ -1,9 +1,9 @@
 ---
-name: review
-description: Simulates four reviewers (including a professor from outside your topic who checks plain English) and a meta-review at your venue, checks citations and that the paper matches the code, adds a Claude/ChatGPT/Gemini check, and splits fixes into easy and difficult. Use for "review my paper", "quick review", "check my citations", "can I submit", "would ChatGPT accept this", "is it clear to an outsider", "too much jargon", or /review [section or mode].
+name: review-draft
+description: Simulates four reviewers (including a professor from outside your topic who checks plain English) and a meta-review at your venue, checks citations and that the paper matches the code, adds a Claude/ChatGPT/Gemini check, and splits fixes into easy and difficult. Use for "review my paper", "quick review", "check my citations", "can I submit", "would ChatGPT accept this", "is it clear to an outsider", "too much jargon", or /review-draft [section or mode].
 ---
 
-# Review
+# Review Draft
 
 Tough and fair, calibrated on **their venue**. Same paper in, same checklist out. **No focus → the whole paper,** not just what changed recently: every section, table, figure, citation, and appendix, checked against the code and `results/`. A focus narrows it: a section, `citations`, `submit`.
 

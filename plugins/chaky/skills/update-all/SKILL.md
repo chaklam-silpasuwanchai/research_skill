@@ -24,7 +24,7 @@ Always the whole project, not just recent changes. Each layer is checked against
    - **Edited a shared prompt?** Compare format-error rates before and after. *E.g. one wording change took them from 4% to 48%.*
 2. **Numbers:** recompute every reported number from raw data with the script (`update-paper/references/stats.md`). Not as expected → `rigor.md` (*When results are unexpected*).
 3. **Plan:** the five musts and the decision table (`plan-method`); each hypothesis confirmed with the researcher.
-4. **Paper (source of truth):** every section, table, and figure against steps 1-3; rewrite what is off with `update-paper` rules (numbers, terms, framing, title). Check every citation (`review/references/citations.md`). `⚠ stale: <why>` only for what can't be rewritten yet. Flag a newer venue template.
+4. **Paper (source of truth):** every section, table, and figure against steps 1-3; rewrite what is off with `update-paper` rules (numbers, terms, framing, title). Check every citation (`review-draft/references/citations.md`). `⚠ stale: <why>` only for what can't be rewritten yet. Flag a newer venue template.
 5. **Notes:** add any missing folder or file from the templates (never overwrite their content); refresh `AGENTS.md` (keep venue, mode, language, lab defaults) and both lab-terms copies; bring every file in `components/` in line with the paper. **Never touch `preferences.md`.**
 6. **Cleanup** (`references/cleanup.md`): safe junk (caches, LaTeX build files, `.DS_Store`, empty folders) → clean and tell; their work (stray files, `_v2`/`final` copies, big files) → ask first.
 7. **Board:** a full `update-board`.
@@ -34,7 +34,7 @@ Checked: code ✅ · numbers ❌ 2 fixed · plan ✅ · citations ❌ 1 not foun
 Paper: rewrote method, results · ⚠ discussion waits on pilot 2
 Cleaned: 14 LaTeX build files · 3 caches
 Needs you: possible bug in scorer.py behind Table 3 (cause: ...) → fix and rerun? · method_v2.tex → keep the newest?
-Next: /review for the reviewer panel
+Next: /review-draft for the reviewer panel
 Say "undo" to reverse any line.
 ```
 Log it as `full update`, then commit.

@@ -11,7 +11,7 @@ The lab maintainer edits this file once. `update-all` copies the **Core** part i
 | Idea refinement | How do we sharpen it? | `brain-dump`, `think-deeply` |
 | Idea validation | Is it new and important? | `update-paper` (papers) |
 | Idea testing | How can we test it convincingly? | `plan-method` |
-| Idea storytelling | How do we tell it? | `update-paper`, `review` |
+| Idea storytelling | How do we tell it? | `update-paper`, `review-draft` |
 
 ## Variables
 | Term | Plain meaning | Example |

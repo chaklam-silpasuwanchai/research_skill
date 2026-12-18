@@ -29,7 +29,7 @@ Which one, or something else?
 | Suspects overlap; "is this novel?"; a paper they found; results contradict the idea | `update-paper` |
 | What to change and measure, participants, pilots, runs | `plan-method` |
 | Writing: the story, a section, stats, figures, reviewer replies | `update-paper` |
-| Draft changed; citations; "can I submit?" | `review` |
+| Draft changed; citations; "can I submit?" | `review-draft` |
 | Recap, forgotten or messy tasks | `update-board` |
 | Files or paper behind the latest work; after a big change; before sharing or submitting; "check everything" | `update-all` |
 | Not happy with what was proposed; wants other paths | `think-deeply` |
