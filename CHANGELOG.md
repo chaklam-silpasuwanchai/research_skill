@@ -4,6 +4,9 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.52.0
+- **Behavior tests** (`plugins/chaky/evals/`, run with `claude plugin eval plugins/chaky --no-publish`): 11 tests, each a student prompt with a plain-English pass rule, run with and without Chaky. They cover too many terms, an unexpected result, outdated tickets, short justifications, the outsider read, confirming the hypothesis, don't just agree, root cause in a reviewer reply, failed test sets as development data, cited baselines in tables, and catching up after a break. First results (one or two runs each): with Chaky, 9 pass, `short-justification` passes half the time, and `catch-up` is unreliable because the test has no project files. Without Chaky, only `dont-just-agree` passes. `MAINTAINERS.md` explains how to run them.
+
 ## 0.51.0
 Fewer, clearer skills (13 → 11):
 - **`update-repo` is renamed `update-all` and absorbs `double-check`:** it sets up or adopts a project, or checks and updates everything from the ground up (code, numbers, plan, paper, notes, cleanup, board), with one report. Full or paid reruns and code fixes behind a result are critical. After updating, run `/plugin update chaky@research_skill`; `/update-repo` and `/double-check` no longer exist.
