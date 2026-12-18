@@ -4,6 +4,9 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.53.0
+- **`review` is renamed `review-draft`.** A bare `/review` sometimes opened Claude Code's built-in code-review command instead of Chaky's paper review. `/review-draft` has no clash (outsider test: 3 of 3 pass). Same behavior, new name; after `/plugin update chaky@research_skill`, type `/review-draft`. The project file `components/review.md` keeps its name. `review` is added to the validator's old-name check.
+
 ## 0.52.1
 - **Firmer "justify briefly" rule** (`writing.md`): one sentence, one reason. Don't list the options tried or what went wrong with each; write "we tried several; five worked best". `update-paper` now names the rule in its own steps, so it applies even when the writing guide isn't read. Test: 4 of 4 pass, up from about half.
 - **Found by the tests:** a bare `/review` sometimes opens Claude Code's built-in code-review command instead of Chaky's `review`; `/chaky:review` always works. The outsider test now uses `/chaky:review`.

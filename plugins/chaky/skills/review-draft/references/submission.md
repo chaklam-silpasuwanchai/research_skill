@@ -1,6 +1,6 @@
 # Submission and camera-ready check
 
-Catch avoidable problems that cause desk rejection or embarrass after acceptance. Mostly mechanical; quality judgement belongs to `review`.
+Catch avoidable problems that cause desk rejection or embarrass after acceptance. Mostly mechanical; quality judgement belongs to `review-draft`.
 **Needs:** paper draft in `paper/`, venue in `AGENTS.md`. A recent review helps; if none, recommend one first.
 
 ## 1. Get the current rules
@@ -12,7 +12,7 @@ Rules change yearly; don't use memory. Search the venue's **current-year call fo
 **Content:** no generic AI-sounding phrasing left (`update-paper` count); no `TODO`, `[CITE?]`, `??`, `XXX`; every reference exists, is verified, and its BibTeX was fetched, not typed from memory; terms match `terms.md`; numbers match across abstract, results, discussion; every figure and table referenced, legible, self-captioned, with venue-required accessibility items; limitations concrete; claims match evidence.
 **Required statements:** every venue-required section, statement, or checklist (limitations, ethics, reproducibility, etc.; confirm against current rules); human-subjects ethics approval/exemption, consent, data handling; LLM/AI-use disclosure per policy (draft it from the `who` tags in `components/log.md`: what the AI suggested vs executed vs the user decided); accurate data and code availability.
 **Artifacts and repo:** shared code and data cleaned, documented, runnable, licensed; no secrets, keys, or identifying/protected data in the repo or git history; logs and results support every number; plan-freeze deviations from `log.md` are disclosed in the paper; analysis scripts rerun.
-**Process:** `review` run on this draft with open 🔴 items resolved or consciously accepted; co-authors approved; advisor sign-off if the Lab defaults require it; track and subject area chosen; deadlines in the user's time zone with a buffer.
+**Process:** `review-draft` run on this draft with open 🔴 items resolved or consciously accepted; co-authors approved; advisor sign-off if the Lab defaults require it; track and subject area chosen; deadlines in the user's time zone with a buffer.
 
 ## 3. Report
 Plain English: **blockers**, **should-fix**, **nice-to-have**. Offer to fix what you can (placeholders, template, anonymity leaks, references). Ask: "Which blocker first?" Update the stage map.
@@ -21,4 +21,4 @@ Plain English: **blockers**, **should-fix**, **nice-to-have**. Offer to fix what
 Re-read the reviews, confirm every promised change, switch to the de-anonymized camera-ready template, add authors, acknowledgements, funding, final artifact links, and rerun the checklist with camera-ready rules.
 
 ## Where problems go
-Missing evidence or non-reproducible result → `plan-method`. Text or consistency → `update-paper`. Novelty or validity doubts → `review`, then that skill.
+Missing evidence or non-reproducible result → `plan-method`. Text or consistency → `update-paper`. Novelty or validity doubts → `review-draft`, then that skill.

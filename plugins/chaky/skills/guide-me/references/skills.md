@@ -13,6 +13,6 @@ Say "guide me" and Chaky suggests a skill; you choose. Or type `/<skill> <focus>
 | suspect something: has someone done this? is it new? | `update-paper` | 10-15 closest papers: what to copy, your one difference |
 | plan to try something | `plan-method` | Fair experiment and tools, learned from 5-15 papers; pilot and run |
 | want to write | `update-paper` | Your story first (with alternative storylines), then sections |
-| want reviewers' opinions | `review` | Four reviewers (one an outsider checking plain English), a meta-review, citations, easy and difficult fixes |
+| want reviewers' opinions | `review-draft` | Four reviewers (one an outsider checking plain English), a meta-review, citations, easy and difficult fixes |
 | feel the AI doesn't write like you | `setup-writing-style` | Learns from a paragraph, papers, emails, blogs; confirms your terms |
 | want everything checked and up to date | `update-all` | Set up; or code, numbers, plan, paper, notes, board checked from the ground up; clutter cleaned |

@@ -30,5 +30,5 @@ Edit `plugins/chaky/skills/update-all/assets/lab-defaults.md` (preferred venues,
 - [ ] The scenarios in `tests/scenarios.md` pass
 - [ ] Install works on macOS and Windows
 - [ ] "guide me" in an empty folder creates the CHI and ACL/NeurIPS layouts correctly
-- [ ] A quick `review` run gives the same results twice on the same draft
+- [ ] A quick `review-draft` run gives the same results twice on the same draft
 - [ ] No secrets or participant data end up in git

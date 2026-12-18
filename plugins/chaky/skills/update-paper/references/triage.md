@@ -34,7 +34,7 @@ Overlap level: **none** (0 yes) · **adjacent** (1-2) · **close** (3-4) · **di
 4. Reflect: **merge** into the plan (update design and paper), **park**, or **drop**. A dropped try is a logged dead end with the lesson.
 
 ## 6. Sync
-Update `related_work.md`, `ideas.md` or the design as chosen. Update the paper's related work and novelty claims (mark ⚠ stale if not done now). Log the decision with who made it. Offer a quick `review` checkpoint if novelty was touched.
+Update `related_work.md`, `ideas.md` or the design as chosen. Update the paper's related work and novelty claims (mark ⚠ stale if not done now). Log the decision with who made it. Offer a quick `review-draft` checkpoint if novelty was touched.
 
 ## Checklist summary to the user
 Use ✅ ok · ❌ not ok · 🔧 to do · ⚠ stale · 🌟 very good. Example: "✅ verified · ⚠ overlap is close (3 of 5) · 🔧 write how we differ · Next: pick Differentiate or Borrow."

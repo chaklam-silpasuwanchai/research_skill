@@ -10,4 +10,4 @@
 5. Fix the codebook where disagreements cluster. Log it.
 6. **At the very end** (saves money and time), hire two humans to label the disagreements plus a random sample, and report human-AI agreement. The paper says honestly that labels were LLM-assisted (AI-use disclosure); LLM labels are a proxy, so claim accordingly.
 
-Outside AI reviews of the paper: `review` (AI reviewer check).
+Outside AI reviews of the paper: `review-draft` (AI reviewer check).
