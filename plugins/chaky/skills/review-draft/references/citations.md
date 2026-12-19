@@ -3,8 +3,8 @@
 A wrong or invented reference can sink a paper. Check **every** entry in the `.bib` and **every** `\cite`, not a sample. Never mark an entry ✅ without a source link you actually opened.
 
 ## For each entry
-1. **Find it** at a real source: DOI (doi.org), Crossref, Semantic Scholar, OpenAlex, DBLP, ACL Anthology, ACM DL, IEEE Xplore, arXiv, OpenReview, or the publisher. Not found anywhere → ❌ `not found` (likely invented); mark the cite `[CITE?]`.
-2. **Match every detail** against that source: exact title, all authors in order, year, venue, volume and pages, DOI. Any mismatch → 🔧 with the correct value.
+1. **Find it** at a real source (search the web every time; never trust memory for whether or where it was published): DOI (doi.org), Crossref, Semantic Scholar, OpenAlex, DBLP, ACL Anthology, ACM DL, IEEE Xplore, arXiv, OpenReview, or the publisher. Not found anywhere → ❌ `not found` (likely invented); mark the cite `[CITE?]`.
+2. **Match every detail** against that source: exact title, all authors in order, year, venue, volume and pages, DOI. Any mismatch → 🔧 with the correct value. Several papers share a title? Check the authors and year: it must be the one the sentence means.
 3. **Right version:** a preprint that has since been published → cite the published version. Mark preprints as preprints.
 4. **Retracted or corrected?** Check the publisher page or Crossref; retracted → ❌.
 5. **Supports its sentence:** open the paper (abstract, the relevant section) and check the sentence that cites it says what the paper actually shows. Not supported or overstated → ❌ with a short quote from the paper.
@@ -14,7 +14,9 @@ A wrong or invented reference can sink a paper. Check **every** entry in the `.b
 ## Across the paper
 - every `\cite` key has a `.bib` entry, and every entry is cited
 - no duplicates (same paper under two keys)
-- consistent format (venue names, capitalization protected with `{}`)
+- consistent format: short venue names in one style ("ACL 2025", not a mix of full and short names), no page numbers unless the venue asks, capitalization protected with `{}`
+- `\citet` when the authors are part of the sentence ("Lee et al. (2024) show ..."), `\citep` otherwise ("... (Lee et al., 2024)"); for `natbib` or the venue's equivalent
+- a reference count in line with close papers at the venue (a very short list looks under-read)
 - self-citations neutral if the venue is double-blind
 
 ## Report (one row per entry, saved in `components/review.md`)
