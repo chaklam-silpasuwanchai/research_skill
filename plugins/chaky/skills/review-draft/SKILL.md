@@ -14,7 +14,7 @@ Tough and fair, calibrated on **their venue**. Same paper in, same checklist out
 4. **Significance:** who cares.
 5. **Writing:** follows `update-paper/references/writing.md` (coherent, plain English, consistent terms, nothing that invites a question) and `update-paper/references/sections.md` (intro's five parts, one contribution, no overpromising).
 6. **Every citation, rigorously** (`references/citations.md`): each entry found and linked, details matched, not retracted, supports its sentence, recent (`update-paper/references/papers.md`). Never ✅ without a link.
-A test passes only with a quote or location; fixed tests, fixed order; unwritten parts are ➖. Tests and scores: `references/rubric.md`. **Submit** mode: `references/submission.md`.
+**Every** rule, paragraph, caption, figure, table, and entry, not a sample; list every problem, not a top three. Each problem quotes the exact text so the student can search for it (line numbers change as they edit). Check mechanical rules (unused labels, `\citet`/`\citep`, duplicate keys, paragraph length, precision) with a small script first; read for the rest, a few rules at a time. A test passes only with a quote or location; fixed tests, fixed order; unwritten parts are ➖. Tests and scores: `references/rubric.md`. **Submit** mode: `references/submission.md`.
 
 ## Panel
 Four short reviews from the tests: **methods expert**, **domain expert**, **skeptic**, and **outsider**.

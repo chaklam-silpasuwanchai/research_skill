@@ -4,6 +4,17 @@
 
 **Names:** lowercase hyphenated words starting with a verb (`update-paper`, `setup-writing-style`). `guide-me` is the front door.
 
+## 0.54.0
+- **Lessons from Zhuang Liu Lab's (Princeton) writing guide, figure guide, and AI paper checking**, each added to its one home, skipping what Chaky already had (10-term limit, AI-sounding words, citation checks):
+  - `writing.md`: spell out abbreviations the first time; one new term at most is typical; no self-praise ("novel", "remarkable"); "commonly assumed" needs a citation; most experiments support the core claims; one precision per measure; new section 7 *Shape on the page* (paragraphs 5-8 lines, short specific section titles, no lone subsection, no contractions).
+  - `sections.md`: the intro tells a story with a tension, states the contribution in 2-3 explicit sentences, and leaves method details to the method; abstract about 15 lines at most; results show concrete examples and failure cases; the conclusion isn't a copy of the abstract.
+  - `figures.md`: table style (no vertical lines, booktabs, one precision per column); plot look (sans-serif, faint grid, crop white space); diagrams (thin black lines, 2-3 layouts first, no AI-generated images); key figures readable without the text; placement near first mention.
+  - `citations.md`: always search, never trust memory for publication status; same-title papers; short venue names; `\citet` vs `\citep`; reference count like close papers.
+  - `submission.md`: layout (typos in captions, widow lines, page limit) and source (one main `.tex`, comments stripped before arXiv, plain-text abstract in the form).
+  - `review-draft`: check every item, not a sample; quote the exact text of each problem so it can be searched; run mechanical checks with a small script first.
+- **`update-paper` justifications:** its own steps now say "never list the options tried or what went wrong with each", because in one test run the writing guide failed to load and the long version slipped through. The `short-justification` judge is stricter too (3 of 4 pass).
+- **New tests:** `intro-story` (passes 2 of 2 with Chaky, 0 of 2 without), `table-style` and `searchable-issues` (pass both ways; kept to catch regressions).
+
 ## 0.53.0
 - **`review` is renamed `review-draft`.** A bare `/review` sometimes opened Claude Code's built-in code-review command instead of Chaky's paper review. `/review-draft` has no clash (outsider test: 3 of 3 pass). Same behavior, new name; after `/plugin update chaky@research_skill`, type `/review-draft`. The project file `components/review.md` keeps its name. `review` is added to the validator's old-name check.
 

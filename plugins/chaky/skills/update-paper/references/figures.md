@@ -21,6 +21,8 @@ Look-ahead disclosure (ours)             78.9       4.8
    No look-ahead                         73.1       4.3
    No calibration                        75.4       4.5
 ```
+**Table style:** no vertical lines (`booktabs`: top, middle, bottom rules); the same decimal precision per column; best result in bold; caption above if the venue's template says so.
+
 Cite borrowed datasets, metrics, and scales in the header or caption; every cited row must exist in the `.bib` and pass the citation check.
 
 **Honesty rules (never break):**
@@ -40,9 +42,14 @@ Show the problem, the insight, and how our approach changes it. Offer **three al
 - One consistent color per condition across all figures; colorblind-safe palette; don't rely on color alone (use markers or line styles too).
 - Fonts and sizes match the paper; legible at print size; vector output (PDF or SVG) unless it's a screenshot. Copy final files to `paper/` figures.
 - Use matplotlib or seaborn unless the user prefers another tool.
+- **Look:** sans-serif font (Helvetica or Arial), text about caption size; a faint dashed grid or none; round axis ticks; wide (landscape) plots; crop white space; thin black lines, not gray.
 
 ## 4. Diagrams
-Ask which tool the user prefers (TikZ, draw.io, Figma, PowerPoint). Keep it simple: few boxes, consistent shapes, left-to-right or top-to-bottom flow, labels in the paper's `terms.md` vocabulary.
+Ask which tool the user prefers (TikZ, draw.io, Figma, PowerPoint). Keep it simple: few boxes, consistent shapes, left-to-right or top-to-bottom flow, labels in the paper's `terms.md` vocabulary. Thin black borders and arrows; no bold inside the diagram. Offer 2-3 layouts before polishing one (a quick HTML or TikZ mock is fine). Don't rely on AI-generated images: they blur text and invent details. If the method is simple, a short pseudocode or code block may beat a diagram.
 
 ## 5. Captions and checks
-Caption states the takeaway and how to read it, and makes sense alone. Anonymize screenshots, names, paths, and logos if the venue is double-blind. Venue-required accessibility items (such as alt text) follow the venue rules. Log chosen figure concepts in `log.md`; update the "Paper: figures" row of the stage map.
+**Readable alone:** many readers only look at the figures and tables, so each key one must make sense without the body text. Caption states the takeaway and how to read it (core results get a detailed caption, a few sentences). Captions are smaller than body text and checked for typos too.
+
+**Placement:** each figure within about half a page of where the text first mentions it; the most important ones full width; every figure and table mentioned in the text. Mix figures, tables, and examples; avoid two pages in a row of only text in the main paper. Show concrete examples and failure samples, not only averages.
+
+**Checks:** anonymize screenshots, names, paths, and logos if the venue is double-blind. Venue-required accessibility items (such as alt text) follow the venue rules. Log chosen figure concepts in `log.md`; update the "Paper: figures" row of the stage map.
